@@ -4,3 +4,4 @@ draft = false
 title = 'Post1'
 +++
 Пост1 на Hugo
+Изменения в пост через github
